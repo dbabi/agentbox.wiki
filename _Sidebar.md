@@ -11,3 +11,4 @@
 - [Contributing](Contributing)
 - [FAQ](FAQ)
 - [Git and GitHub](Git-and-GitHub)
+- [Phone](Phone)
