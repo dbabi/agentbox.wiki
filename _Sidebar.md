@@ -10,6 +10,7 @@
 - [Roadmap](Roadmap)
 - [Contributing](Contributing)
 - [FAQ](FAQ)
+- [Comparison](Comparison)
 - [Approvals](Approvals)
 - [Git and GitHub](Git-and-GitHub)
 - [Phone](Phone)
